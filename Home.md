@@ -1,6 +1,7 @@
 Welcome to the Codeup2.dev wiki!
 
 This Repository will cover exercises from: 
+
 -Codeup 
 
 -"Javascript & JQuery" by Jon Duckett
